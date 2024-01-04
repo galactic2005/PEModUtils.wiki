@@ -2,7 +2,7 @@
 
 ## Usage
 
-apicompatibleutil is a module used to make compatibility easier between different versions of PE.
+*apicompatibleutil* is a module used to make compatibility easier between different versions of PE.
 
 This module can be used not only for compatibility for older versions of PE, but also newer versions when they release by updating this module.
 
