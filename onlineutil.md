@@ -7,8 +7,6 @@ onlineutil is a module used for [Psych Engine Online](https://github.com/Snirozu
 ## Variables
 
 ```lua
-_VERSION = '2.0.0'
-
 --- Table of default player stats in order
 tableDefaultPlayerStats = {
     0,
