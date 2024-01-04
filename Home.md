@@ -4,10 +4,10 @@ Welcome to the PEModUtils wiki! Online documentation is available right at your 
 
 ## Utility API
 
-* apicompatibleutil
-* fileutil
-* modutil
+* [apicompatibleutil](https://github.com/galactic2005/PEModUtils/wiki/apicompatibleutil)
+* [fileutil](https://github.com/galactic2005/PEModUtils/wiki/fileutil)
+* [modutil](https://github.com/galactic2005/PEModUtils/wiki/modutil)
 
 ## Engine-Specific Utility API
 
-* onlineutil
+* [onlineutil](https://github.com/galactic2005/PEModUtils/wiki/onlineutil)
