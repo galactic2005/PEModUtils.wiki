@@ -19,11 +19,7 @@ mostRecentFileWrittenTo = ''
 
 ## Functions
 
-### isFolder(fileString:String, startFromCurrentModDirectory:Boolean)
-
-Checks if `fileString` is a folder or not by searching for a period.
-
-### getModsList(type:String)
+### getModsList(type?: string = 'all')
 
 Gets the current mods list from `modsList.txt`.
 
@@ -33,24 +29,30 @@ Gets the current mods list from `modsList.txt`.
 * `'active'` - Gets all mods that are active.
 * `'inactive'` - Gets all mods that are inactive.
 
-If `type` is not of one of these three strings, then it'll default to `'all'`.
+### isFolder(fileString: string, startFromCurrentModDirectory?: boolean = true)
 
-### readListFile(path:String, startFromCurrentModDirectory:Boolean)
+Checks if `fileString` is a folder or not by searching for a period.
 
-Returns the contents of a list file as a table.
+### listFile Class
 
 Refer to `characterList.txt`, `stageList.txt`, or `weekList.txt` for the formatting of list files.
 
-### writeListFile(path:String, tableToInsert:Table, startFromCurrentModDirectory:Boolean)
+#### listFile.read(path:String, startFromCurrentModDirectory:Boolean)
+
+Returns the contents of a list file as a table.
+
+If `startFromCurrentModDirectory` is not defined, it'll be `true`.
+
+#### listFile.readLine(path: string, linePosition?: integer, startFromCurrentModDirectory?: boolean = true)
+
+Returns one line of content from a file as a string; or `nil` if no file is found or if the file doesn't contain content.
+
+If `linePosition` isn't defined or is nil, then this function will return a random line of content.
+
+#### listFile.write(path: string, tableToInsert: table, startFromCurrentModDirectory?: boolean = true)
 
 Writes a list file using a table.
 
 Any table elements in `tableToInsert` that are not of a `number` or `string` will be skipped from being written.
 
 If the file at `path` is an existing file, it'll be overwritten.
-
-### returnLineFromFile(path:String, startFromCurrentModDirectory:Boolean, ?linePosition:Integer)
-
-Returns one line of content from a file as a string; or `nil` if no file is found or if the file doesn't contain content.
-
-If `linePosition` isn't specified, then this function will return a random line of content.
