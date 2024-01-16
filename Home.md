@@ -4,9 +4,11 @@ Welcome to the PEModUtils wiki! Online documentation is available right at your 
 
 ## Utility API
 
+### No Folder
+
 * [apicompatible](https://github.com/galactic2005/PEModUtils/wiki/apicompatible) - module used to make compatibility easier between different versions of Pysch Engine.
-* [color](https://github.com/galactic2005/PEModUtils/wiki/mod) - module used to manipulate colors.
-* [extramath](https://github.com/galactic2005/PEModUtils/wiki/mod) - module used to do math functions that are not included with the math library.
+* [color](https://github.com/galactic2005/PEModUtils/wiki/color) - module used to manipulate colors.
+* [extramath](https://github.com/galactic2005/PEModUtils/wiki/extramath) - module used to do math functions that are not included with the math library.
 * [mod](https://github.com/galactic2005/PEModUtils/wiki/mod) - module used to manipulate mods or read data from other mods.
 
 ### Data Serialization
