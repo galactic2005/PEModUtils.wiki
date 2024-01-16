@@ -4,11 +4,20 @@ Welcome to the PEModUtils wiki! Online documentation is available right at your 
 
 ## Utility API
 
-* [apicompatibleutil](https://github.com/galactic2005/PEModUtils/wiki/apicompatibleutil) - module used to make compatibility easier between different versions of PE.
-* [datautil](https://github.com/galactic2005/PEModUtils/wiki/datautil) - module used to convert or handle data.
-* [fileutil](https://github.com/galactic2005/PEModUtils/wiki/fileutil) - module used to write or read from files in specific ways.
-* [modutil](https://github.com/galactic2005/PEModUtils/wiki/modutil) - module used for manipulating mods or reading data from other mods.
+* [apicompatible](https://github.com/galactic2005/PEModUtils/wiki/apicompatible) - module used to make compatibility easier between different versions of Pysch Engine.
+* [color](https://github.com/galactic2005/PEModUtils/wiki/mod) - module used to manipulate colors.
+* [extramath](https://github.com/galactic2005/PEModUtils/wiki/mod) - module used to do math functions that are not included with the math library.
+* [mod](https://github.com/galactic2005/PEModUtils/wiki/mod) - module used to manipulate mods or read data from other mods.
 
-## Engine-Specific Utility API
+### Data Serialization
 
-* [onlineutil](https://github.com/galactic2005/PEModUtils/wiki/onlineutil) - module used for [Psych Engine Online](https://github.com/Snirozu/Funkin-Psych-Online/) by Snirozu.
+* [haxeserialization](https://github.com/galactic2005/PEModUtils/wiki/haxeserialization) - module used to handle serialized data in the haxe format through serialization or unserialization.
+
+### Engine-Specific Utilities
+
+* [psychonline](https://github.com/galactic2005/PEModUtils/wiki/psychonline) - module used for [Psych Engine Online](https://github.com/Snirozu/Funkin-Psych-Online/) by Snirozu.
+
+### File Manipulation
+
+* [file](https://github.com/galactic2005/PEModUtils/wiki/file) - module used to write or read from files in specific ways.
+* [listfile](https://github.com/galactic2005/PEModUtils/wiki/listfile) - module used for manipulating mods or reading data from other mods.
